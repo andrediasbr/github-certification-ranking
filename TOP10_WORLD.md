@@ -1,6 +1,6 @@
 # 🌍 TOP 10 GitHub Certifications - Global
 
-> Last updated: November 25, 2026 at 07:14 UTC
+> Last updated: November 29, 2026 at 05:41 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -23,10 +23,10 @@
 
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | Xebia | 656 | 61 |
+| 🥇 #1 | Xebia | 658 | 61 |
 | 🥈 #2 | Canarys Automations Limited | 544 | 39 |
 | 🥉 #3 | Avanade | 516 | 98 |
-| #4 | Tata Consultancy Services | 483 | 291 |
+| #4 | Tata Consultancy Services | 481 | 290 |
 | #5 | Microsoft | 430 | 236 |
 
 ---
@@ -35,18 +35,18 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | India | 20096 | 16606 |
-| 🥈 #2 | United States | 3632 | 2519 |
-| 🥉 #3 | Brazil | 2161 | 1515 |
-| #4 | United Kingdom | 1015 | 718 |
-| #5 | Netherlands | 782 | 303 |
+| 🥇 #1 | India | 20126 | 16617 |
+| 🥈 #2 | United States | 3634 | 2520 |
+| 🥉 #3 | Brazil | 2163 | 1515 |
+| #4 | United Kingdom | 1016 | 719 |
+| #5 | Netherlands | 783 | 303 |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 30,867
-- **Total Badges Earned**: 39,950
+- **Total Certified Users**: 30,890
+- **Total Badges Earned**: 40,002
 - **Average Badges per User**: 1.29
 - **Highest Badge Count**: 25
 

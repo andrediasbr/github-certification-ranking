@@ -1,6 +1,6 @@
 # 🇪🇺 TOP 10 GitHub Certifications - Europe
 
-> Last updated: November 25, 2026 at 07:14 UTC
+> Last updated: November 29, 2026 at 05:41 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -23,11 +23,11 @@
 
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | Xebia | 401 | 38 |
+| 🥇 #1 | Xebia | 403 | 38 |
 | 🥈 #2 | Eficode | 191 | 25 |
 | 🥉 #3 | Microsoft | 156 | 71 |
 | #4 | Avanade | 147 | 44 |
-| #5 | Delta-N | 55 | 5 |
+| #5 | Delta-N | 56 | 5 |
 
 ---
 
@@ -35,18 +35,18 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United Kingdom | 1015 | 718 |
-| 🥈 #2 | Netherlands | 782 | 303 |
-| 🥉 #3 | Spain | 609 | 451 |
-| #4 | Germany | 585 | 339 |
+| 🥇 #1 | United Kingdom | 1016 | 719 |
+| 🥈 #2 | Netherlands | 783 | 303 |
+| 🥉 #3 | Spain | 610 | 452 |
+| #4 | Germany | 588 | 340 |
 | #5 | Poland | 485 | 290 |
 
 ---
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 4,047
-- **Total Badges Earned**: 6,378
+- **Total Certified Users**: 4,053
+- **Total Badges Earned**: 6,386
 - **Average Badges per User**: 1.58
 - **Highest Badge Count**: 25
 
