@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+IVAN,,RASPOVIC,2,/users/ivan-raspovic.99afd46e/badges,
 Serhii,,Udovenko,1,/users/serhii-udovenko.9dce6fed/badges,
 Dubravko,,Vončina,1,/users/dubravko-voncina/badges,NTT DATA
 Leon,,Pastuović,1,/users/leon-pastuovic/badges,
@@ -7,4 +8,3 @@ Artem,,Stankov,1,/users/artem-stankov/badges,Automat-IT
 Antonio,,Dumić,1,/users/antonio-dumic/badges,
 Matko,,Popovic,1,/users/matko-popovic/badges,none
 Ivan,,Nižić,1,/users/ivan-nizic/badges,
-IVAN,,RASPOVIC,1,/users/ivan-raspovic.99afd46e/badges,

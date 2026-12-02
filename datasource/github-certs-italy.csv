@@ -1,4 +1,16 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Matteo,,Pastore,1,/users/matteo-pastore/badges,
+Noemi,,Demarchi,1,/users/noemi-demarchi/badges,
+Valerio,,Bianchi,1,/users/valerio-bianchi.1aa8a066/badges,
+Fabio,,Rea,1,/users/fabio-rea.0126b08a/badges,
+Fabio,,Pagura,1,/users/fabio-pagura.f58a74d1/badges,
+Riccardo,,Di Pasquali,2,/users/riccardo-di-pasquali.ea4dcd3f/badges,
+Federico,,Porceddu,1,/users/federico-porceddu.1817d809/badges,Avanade
+Campese,,Francesco,1,/users/campese-francesco/badges,
+Giancarlo,,Lelli,1,/users/giancarlo-lelli.43c3789f/badges,
+Fabio,,Sabatini,1,/users/fabio-sabatini.98428d5f/badges,
+Francesco,,Semeraro,1,/users/francesco-semeraro.99cb0aca/badges,
+Nicola,,Gravina,3,/users/nicola-gravina/badges,Reply
 Luca,,Tosto,1,/users/luca-tosto.fa07794e/badges,
 Alena,,Khvat,1,/users/alena-khvat/badges,
 Enrico,,Garau,1,/users/enrico-garau/badges,
@@ -87,7 +99,6 @@ Giulia,,Cocco,1,/users/giulia-cocco/badges,
 Mihai,,Draghia,1,/users/mihai-draghia.9c89156d/badges,
 Sergiy,,Musiyenko,1,/users/musiyenko/badges,SM Software
 Salvatore,,Sorrentino,1,/users/salvatore-sorrentino/badges,
-Riccardo,,Di Pasquali,1,/users/riccardo-di-pasquali.ea4dcd3f/badges,
 Marcello,,Maugeri,1,/users/marcello-maugeri.e92f07fb/badges,CybPass
 Alberto,,De Natale,1,/users/alberto-de-natale.f0943ed5/badges,
 Domenico,,Citera,1,/users/domenico-citera/badges,
@@ -110,7 +121,6 @@ Aronne,,Gandini,1,/users/aronne-gandini/badges,
 Gurwi,,30,1,/users/gurwi-30/badges,
 Angelo,,Ingrassia,1,/users/angelo-ingrassia/badges,
 Gerardo,,Greco,2,/users/gerardo-greco/badges,
-Nicola,,Gravina,2,/users/nicola-gravina/badges,Reply
 Simone,,Musetti,1,/users/simone-musetti/badges,
 Renato,,Loiacono,1,/users/renato-loiacono/badges,
 Alessandro,,Magistroni,1,/users/alessandro-magistroni/badges,

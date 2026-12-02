@@ -1,4 +1,10 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Artem,,Belmeha,1,/users/artem-belmeha/badges,
+Nataliia,,Pakhol,1,/users/nataliia-pakhol/badges,
+Oleksandr,,Kravchenko,2,/users/oleksandr-kravchenko.84fd5000/badges,
+Dmytro,,Shtepura,2,/users/dmytro-shtepura/badges,
+Dmytro,,Fesyk,3,/users/dmytro-fesyk/badges,
+bohdan,,zhylavskyi,2,/users/bohdan-zhylavskyi/badges,
 Pavlo,,Rudenko,1,/users/pavlo-rudenko/badges,
 Gabriel,,Young,1,/users/gabriel-young.845b79b4/badges,
 Vladislav,,Shevchenko,1,/users/vladislav-shevchenko.0d82fa5e/badges,
@@ -53,7 +59,6 @@ Ostap,,Elyashevskyy,1,/users/ostap-elyashevskyy/badges,
 Tetiana,,Ashri,1,/users/tetiana-ashri/badges,
 Anatolii,,Divenko,1,/users/anatolii-divenko/badges,
 Yurii,,Belichenko,1,/users/ybeliche/badges,
-Dmytro,,Fesyk,2,/users/dmytro-fesyk/badges,
 Denys,,Chesanovskyi,1,/users/chesanovskiydv/badges,
 Artem,,Epishov,4,/users/artem-epishov/badges,
 Serhii,,Serdiuk,2,/users/serhii-serdiuk-dev/badges,BIScience
@@ -88,9 +93,6 @@ Oleksandr,,Dumynskyi,1,/users/oleksandr-dumynskyi/badges,Playtech
 Nazar,,Bezuhlyi,1,/users/nazar-bezuhlyi/badges,
 Farhad,,Mammadov,1,/users/farhadsu/badges,Pinghome
 Oleksandr,,Mykytenko,1,/users/oleksandr-mykytenko/badges,softserve inc
-Oleksandr,,Kravchenko,1,/users/oleksandr-kravchenko.84fd5000/badges,
-Dmytro,,Shtepura,1,/users/dmytro-shtepura/badges,
-bohdan,,zhylavskyi,1,/users/bohdan-zhylavskyi/badges,
 Ivan,,Babai,1,/users/ivan-babai/badges,
 Andrii,,Tymoshyk,1,/users/andrii-tymoshyk.f063755a/badges,
 Ihor,,Denyskov,1,/users/ihor-denyskov/badges,Oracle
@@ -99,7 +101,6 @@ Yehor,,Misiats,1,/users/yehor-misiats/badges,
 Pavel,,Stetsenko,1,/users/pavel-stetsenko/badges,
 Ivan,,Haienko,1,/users/ivan-haienko.4ae61d97/badges,
 Vladyslav,,Martyshev,1,/users/vlad-martyshev/badges,EPAM
-Nataliia,,Pakhol,0,/users/nataliia-pakhol/badges,
 Mykhailo,,T,0,/users/mykhailot/badges,
 Anton,,Zub,0,/users/anton-zub.81637922/badges,
 Mykyta,,Totskyi,0,/users/mykyta-totskyi/badges,

@@ -1,7 +1,23 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
-Jaysson,,Avendaño,4,/users/jaysson-avendano/badges,
+Jeitson,,Barajas,1,/users/jeitson-barajas/badges,
+Luis Augusto,,Alvarez Espitia,1,/users/luis-augusto-alvarez-espitia/badges,TD SYNNEX
+Constanza,,Pinilla,1,/users/constanza-pinilla/badges,
+Alex Mauricio,,Castillo Castillo,1,/users/alex-mauricio-castillo-castillo.32ea9014/badges,
+Jonathan,,Cortes,1,/users/jonathan-cortes.25d5f376/badges,NEORIS
+John,,Duque,1,/users/john-duque.b7960519/badges,
+Javier,,Galindo,1,/users/javier-galindo.09a9da3f/badges,
+Victor,,Aparicio,4,/users/victor-aparicio.6bf76fcb/badges,
+Rafael,,Velasquez,2,/users/rafael-velasquez.24ba031c/badges,
+Diana,,Herran,1,/users/diana-herran.092ed82f/badges,
+Victoria,,Polanco,1,/users/victoria-polanco.73e369ee/badges,
+Diego,,Caicedo,3,/users/diego-caicedo.f8b06eac/badges,diego caicedo
+Steve,,Cardenas,1,/users/steve-cardenas.0154548e/badges,
+Carlos,,García Jaramillo,2,/users/carlos-garcia-jaramillo/badges,
+Jaysson,,Avendaño,5,/users/jaysson-avendano/badges,
+Giovanny,,Saray,1,/users/giovanny-saray/badges,SoftwareONE
+Edgardo,,Anaya,1,/users/edgardo-anaya/badges,
+William,,Quintero,10,/users/willraido/badges,Clever IT
 Haseeb,Rehan,Aziz,2,/users/haseebrehanxebia/badges,Xebia Colombia
-William,,Quintero,9,/users/willraido/badges,Clever IT
 Jose Guillermo,,Villamizar Castillo,1,/users/jose-guillermo-villamizar-castillo/badges,
 María Cristina,,Montoya López,1,/users/maria-cristina-montoya-lopez/badges,
 Wilmer,,Sierra,1,/users/wilmer-sierra.4572f813/badges,
@@ -44,7 +60,6 @@ Javier,,Camargo,1,/users/javier-camargo.dee0b9fa/badges,
 Jhennifer Caterine,,Porras Morato,1,/users/jhennifer-caterine-porras-morato/badges,
 Miguel Angel,,Ampudia Gomez,1,/users/miguel-angel-ampudia-gomez.b0ca068f/badges,
 David,,Montoya Ledesma,1,/users/david-montoya-ledesma/badges,
-Diego,,Caicedo,2,/users/diego-caicedo.f8b06eac/badges,diego caicedo
 Eliana Eudora,,Suancha Guzman,2,/users/eliana-eudora-suancha-guzman/badges,
 Diego Fernando,,Clavijo Hurtado,1,/users/diego-fernando-clavijo-hurtado/badges,
 Felipe,Andrés,López,1,/users/felipe-andres-lopez/badges,
@@ -60,7 +75,6 @@ JAIR ENRIQUE,,VIDES BERDUGO,1,/users/jair-enrique-vides-berdugo/badges,
 Renzo de Jesus,,Barrios Pajaro,1,/users/renzo-de-jesus-barrios-pajaro/badges,
 Jose Alejandro,,Montenegro Lizcano,1,/users/jose-alejandro-montenegro-lizcano/badges,
 David,,Orjuela,1,/users/david-orjuela.645e62c8/badges,
-Victoria,,Polanco,0,/users/victoria-polanco.73e369ee/badges,
 Jaime Andres,,Osorio Ramirez,1,/users/jaime-andres-osorio-ramirez/badges,
 MIGUEL ANGEL,,SAENZ TIBAMBRE,1,/users/miguel-angel-saenz-tibambre/badges,
 Jason,,James,1,/users/jason-james.f07f527f/badges,Independent
@@ -73,7 +87,6 @@ Daniel Alejandro,,Gomez Acero,1,/users/daniel-alejandro-gomez-acero/badges,
 Selene,,Solano Vera,1,/users/selene-solano-vera/badges,
 Juan Manuel,,Medina Baron,1,/users/juan-manuel-medina-baron/badges,
 Juan Nicolas,,Piedrahita Salas,1,/users/juan-nicolas-piedrahita-salas.56624bc2/badges,
-Carlos,,García Jaramillo,1,/users/carlos-garcia-jaramillo/badges,
 Javier,,Navarro,1,/users/javier-navarro.f7003bc5/badges,
 Fabian Gustavo,,Alarcon Chavez,1,/users/fabian-gustavo-alarcon-chavez/badges,
 Edwar,,Guzman,1,/users/edwar-guzman/badges,
@@ -207,7 +220,6 @@ Harold,,Ochoa Buitrago,1,/users/harold-ochoa-buitrago/badges,
 Jonathan,,Chitiva,1,/users/jonathan-chitiva/badges,
 Angie,,Mora,1,/users/angie-mora.c3081c35/badges,
 Juan Sebastian,,Botello Hurtado,1,/users/juan-sebastian-botello-hurtado/badges,
-Victor,,Aparicio,3,/users/victor-aparicio.6bf76fcb/badges,
 Sebastian,,Torres Acosta,1,/users/sebastian-torres-acosta/badges,
 Laura,,Cortes,1,/users/laura-cortes.f6fd29a5/badges,
 Carlos Mario,,Cardona Ochoa,1,/users/carlos-mario-cardona-ochoa/badges,
@@ -232,7 +244,6 @@ Angel,Felipe,Aldana,1,/users/angel-aldana.f80411c3/badges,
 carolina,,medina,1,/users/carolina-medina.efb27699/badges,
 Giovanny,,Restrepo,1,/users/giovanny-restrepo/badges,
 Juan,,Bravo,1,/users/juan-bravo.340e3ef9/badges,
-Rafael,,Velasquez,1,/users/rafael-velasquez.24ba031c/badges,
 Juan Pablo,,Martinez Mahecha,1,/users/juan-pablo-martinez-mahecha/badges,Globant
 Juan Sebastian,,Ovalle Rivera,1,/users/juan-sebastian-ovalle-rivera.9036246a/badges,
 Santiago,,Garcia Gil,1,/users/santiago-garcia-gil/badges,Bancolombia
@@ -326,7 +337,4 @@ Camilo,,Restrepo,1,/users/camilo-restrepo.8a378ec6/badges,
 Jose,,Barrantes,1,/users/jose-barrantes.e0e6c6da/badges,
 Said,,Fayad,1,/users/said-fayad/badges,
 Harold,,Gomez,1,/users/harold-gomez.c2163dfc/badges,
-Edgardo,,Anaya,0,/users/edgardo-anaya/badges,
 Ever Enrique,,Sardoth Hernández,0,/users/ever-enrique-sardoth-hernandez/badges,
-Steve,,Cardenas,0,/users/steve-cardenas.0154548e/badges,
-Giovanny,,Saray,0,/users/giovanny-saray/badges,SoftwareONE

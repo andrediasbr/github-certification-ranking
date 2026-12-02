@@ -1,18 +1,40 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
-Tommi,,Santamaa,2,/users/tommi-santamaa/badges,
-Henri,,Immonen,1,/users/henri-immonen/badges,
-Joni,,Lahtinen,2,/users/joni-lahtinen/badges,
-Henry,,Luosujärvi,6,/users/henry-luosujarvi/badges,
-Heidi,,Koivisto,20,/users/heidi-koivisto.dd513e2c/badges,Eficode
-Jarmo,,Koivusaari,5,/users/jarmo-koivusaari/badges,Eficode Oy
-Tero,,Takala,6,/users/tero-takala/badges,
-Juha,,Luoto,6,/users/juha-luoto/badges,Eficode
+Mika,,Lahtinen,1,/users/mika-lahtinen.890ce478/badges,
+Joe Frixon,,Irudayaraj,1,/users/joe-frixon-irudayaraj/badges,
+Jani,,Luuppala,1,/users/jani-luuppala/badges,Arrow ECS Finland
+Teemu,,Partanen,1,/users/teemu-partanen/badges,
+Antti,,Kiiskinen,1,/users/antti-kiiskinen/badges,
+Heikki,,Hämäläinen,2,/users/heikki-hamalainen.b9bf5af9/badges,
+Mohammad,,Rahimzadeh,1,/users/mohammad-rahimzadeh.921c17a1/badges,
+Toni,,Korpela,2,/users/toni-korpela/badges,
+Tuomas,,Koskipahta,5,/users/tuomas-koskipahta/badges,
+Tommi,,Santamaa,3,/users/tommi-santamaa/badges,
+Tero,,Takala,7,/users/tero-takala/badges,
+Tatu,,Kairi,2,/users/tatu-kairi/badges,
+Strasdosky,,Otewa,2,/users/strasdosky-otewa/badges,
+Sari,,Ahonen,2,/users/sari-ahonen/badges,
+Rachmad,,Fauzan,3,/users/rachmad-fauzan/badges,
+Pekka,,Sahi,7,/users/pekka-sahi.d4158f93/badges,
+Miska,,Braun,7,/users/miskabraun/badges,Eficode Oy
+Mika,,Tavi,6,/users/mika-tavi/badges,Eficode
+Maija,,Poppanen,3,/users/maija-poppanen/badges,
+Kalle,,Sirkesalo,2,/users/kalle-sirkesalo/badges,
+Juha,,Luoto,7,/users/juha-luoto/badges,Eficode
+Joni,,Lahtinen,3,/users/joni-lahtinen/badges,
+Jarmo,,Koivusaari,6,/users/jarmo-koivusaari/badges,Eficode Oy
+Jae,,Lo Presti,3,/users/jae-lo-presti/badges,
+Henry,,Luosujärvi,7,/users/henry-luosujarvi/badges,
+Henri,,Immonen,2,/users/henri-immonen/badges,
+Heikki,,Europaeus,4,/users/heikki-europaeus/badges,
+Heidi,,Koivisto,21,/users/heidi-koivisto.dd513e2c/badges,Eficode
+Gleb,,Tishchenko,2,/users/gleb-tishchenko/badges,Eficode
+Evgenii,,Smirnov,2,/users/evgenii-smirnov.eb138467/badges,
+Emil,,Heliste,2,/users/emil-heliste/badges,
+Heikki,,Poikolainen,3,/users/heikki-poikolainen/badges,
+Bushra,,Zafar,2,/users/bushra-zafar.a3dd1d75/badges,
+Filip,,Norrgård,2,/users/filip-norrgard/badges,Accenture
 Toni,,Laakso,19,/users/toni-laakso/badges,TLXO Creative Services
-Miska,,Braun,6,/users/miskabraun/badges,Eficode Oy
-Pekka,,Sahi,6,/users/pekka-sahi.d4158f93/badges,
 Eero-Veikko,,Laine,1,/users/eero-veikko-laine/badges,
-Heikki,,Europaeus,3,/users/heikki-europaeus/badges,
-Mika,,Tavi,5,/users/mika-tavi/badges,Eficode
 Juha,,Toivonen,0,/users/juha-toivonen.73e8e085/badges,
 Waqar,,Ahmed,1,/users/waqar-ahmed.b0b70274/badges,
 Elisa,,Naskali,1,/users/elisa-naskali.99ae62c2/badges,
@@ -27,14 +49,12 @@ Juha,,Karvonen,2,/users/juha-karvonen/badges,Microsoft
 Jesse,,Karsimus,1,/users/jesse-karsimus/badges,
 Jere,,Talvitie,1,/users/jere-talvitie/badges,
 Matilde,,Tassinari,1,/users/matilde-tassinari/badges,
-Sari,,Ahonen,1,/users/sari-ahonen/badges,
 Jere,,Mäennenä,1,/users/jere-maennena/badges,
 Sini,,Tistelgrén,1,/users/sini-tistelgren/badges,Eficode
 Mikko,,Rantanen,1,/users/mikko-rantanen.bae9b223/badges,
 Daniel,,Vaskivaara,5,/users/daniel-vaskivaara/badges,Eficode
 Nam,,Phan,1,/users/nam-phan.62eedd14/badges,
 Jukka,,Paasonen,1,/users/jukka-paasonen/badges,
-Maija,,Poppanen,2,/users/maija-poppanen/badges,
 Ville,,Hokkinen,1,/users/ville-hokkinen/badges,uni oulu
 Antti,,Halmetoja,3,/users/antti-halmetoja/badges,Eficode
 Hannu,,Alamäki,1,/users/hannu-alamaki/badges,
@@ -44,20 +64,15 @@ Alessio,,De Paoli,4,/users/alessio-de-paoli/badges,
 Osman,,Elamin,4,/users/osman-elamin/badges,Eficode
 Matias,,Paavilainen,1,/users/matias-paavilainen/badges,
 Ilpo,,Tornqvist,1,/users/ilpo-tornqvist.1fe2fb36/badges,
-Jae,,Lo Presti,2,/users/jae-lo-presti/badges,
-Strasdosky,,Otewa,1,/users/strasdosky-otewa/badges,
 Toni,,Pehkonen,1,/users/toni-pehkonen.71d47d15/badges,
 Magnus,,Mouritzen,1,/users/magnus-mouritzen/badges,
 Juho,,Bruun,1,/users/juho-bruun/badges,
 Sanket,,Joshi,1,/users/sanketjoshi31/badges,
 Juha,,Järvensivu,1,/users/juha-jarvensivu/badges,
 Rinat,,Iamaev,1,/users/rinat-iamaev/badges,
-Rachmad,,Fauzan,2,/users/rachmad-fauzan/badges,
 Niko,,Herold,0,/users/niko-herold/badges,
 Niko,,Ikonen,3,/users/niko-ikonen/badges,
 Hannu,,Piki,1,/users/hannu-piki/badges,Eficode
-Tatu,,Kairi,1,/users/tatu-kairi/badges,
-Tuomas,,Koskipahta,4,/users/tuomas-koskipahta/badges,
 Jan-Erik,,Granbacka,2,/users/jan-erik-granbacka/badges,
 Tony,,Lam,1,/users/tony-lam.1c9a23dd/badges,
 MAN ON,,KWOK,1,/users/man-on-kwok/badges,
@@ -67,10 +82,7 @@ Rasmus,,Paltschik,2,/users/rasmus-paltschik/badges,
 Taige,,Wang,1,/users/taigewang/badges,
 Joonas,,Venäläinen,1,/users/joonas-venalainen/badges,
 Dinesh Singh,,Bisht,1,/users/dinesh-singh-bisht.0f6d30da/badges,Eficode Oy
-Emil,,Heliste,1,/users/emil-heliste/badges,
-Filip,,Norrgård,1,/users/filip-norrgard/badges,Accenture
 Saara,,Pekkala,4,/users/saara-pekkala/badges,Eficode Oy
-Kalle,,Sirkesalo,1,/users/kalle-sirkesalo/badges,
 Marc,,Dillon,1,/users/marc-dillon.96a2e5f6/badges,
 Naga Dheeraj,,Biddala,1,/users/naga-dheeraj-biddala/badges,
 Jukka,,Karjalainen,3,/users/jukka-karjalainen.4fc58ba5/badges,
@@ -79,7 +91,6 @@ Pekka,,Prökkinen,1,/users/pekka-prokkinen.5d49e8a3/badges,
 Laura,,Vuorenoja,2,/users/laura-vuorenoja/badges,
 JUKKA,,KOSKELIN,3,/users/jukka-koskelin/badges,
 Jari,,Parviainen,1,/users/jari-parviainen.c3db1150/badges,
-Toni,,Korpela,1,/users/toni-korpela/badges,
 Tuomas,,Kekkonen,1,/users/tuomas-kekkonen/badges,
 Niklas,,Liljestrand,1,/users/niklas-liljestrand/badges,
 Victoria,,Vavulina,1,/users/victoria-vavulina/badges,
@@ -89,14 +100,10 @@ Leevi,,Lehtonen,1,/users/leevi-lehtonen/badges,
 Jeremias,,Korhonen,1,/users/jeremias-korhonen/badges,
 Juho,,Saarinen,1,/users/juho-saarinen.5fc95ae6/badges,Mavericks Software Oy
 Ari,,Palo,2,/users/aripalo/badges,
-Evgenii,,Smirnov,1,/users/evgenii-smirnov.eb138467/badges,
-Heikki,,Poikolainen,3,/users/heikki-poikolainen/badges,
 Daniel,,Kaluski,0,/users/daniel-kaluski/badges,
 Heikki-Jussi,,Niemi,0,/users/heikki-jussi-niemi/badges,Mallow
-Gleb,,Tishchenko,1,/users/gleb-tishchenko/badges,Eficode
 Lasse,,Mikkonen,1,/users/lasse-mikkonen/badges,Eficode
 Raimond,,Gaev,0,/users/raimond-gaev/badges,
-Bushra,,Zafar,1,/users/bushra-zafar.a3dd1d75/badges,
 Aapo,,Kokko,1,/users/aapo-kokko/badges,Finago Oy
 Alireza,,Mahmoodi,1,/users/alireza-mahmoodi.957716df/badges,
 Markus,,Lintuala,1,/users/markus-lintuala/badges,Elisa Oyj

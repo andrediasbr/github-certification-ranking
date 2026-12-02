@@ -1,5 +1,9 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
-Mateus,,Lenhart,10,/users/mateus-lenhart/badges,ilegra
+Teresa,,Rego,1,/users/teresa-rego/badges,
+FRANCISCO,,CEIA,1,/users/franciscopceia/badges,
+Carlos,,Sousa,1,/users/carlos-sousa.6fdfa6d1/badges,
+Mateus,,Lenhart,11,/users/mateus-lenhart/badges,ilegra
+João,,Simões,3,/users/joao-simoes.1a7beb06/badges,
 Anderson,,Acosta,1,/users/anderson-acosta/badges,
 Ana Sofia,,Mendes,1,/users/ana-sofia-mendes.73222103/badges,
 Dario,,Lima,3,/users/dario-lima.8127a185/badges,
@@ -114,7 +118,6 @@ Walter,Nascimento,Barroso,1,/users/walter-nascimento-barroso/badges,Freelancer
 Livio,,Costa,1,/users/livio-costa.416f3083/badges,
 Filipe,,Ventura,1,/users/filipe-ventura/badges,Siemens
 Luis,,Raposo,1,/users/luis-raposo.c1632bf9/badges,
-João,,Simões,2,/users/joao-simoes.1a7beb06/badges,
 Andreia,,Domingues,3,/users/andreia-domingues/badges,
 Manuel,,Martins,2,/users/manuel-martins.c64df245/badges,Deloitte
 Luis,,Freitas,1,/users/luis-freitas.1a92316a/badges,

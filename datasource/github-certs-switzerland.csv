@@ -1,5 +1,9 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
-Oskar,Malte,Arden,3,/users/oskar-dorfler/badges,
+Andreas,,Heim,1,/users/andreas-heim.279100fc/badges,
+Christian,,Reiners,1,/users/christian-reiners/badges,SoftwareONE
+Oskar,Malte,Arden,4,/users/oskar-dorfler/badges,
+Adrian,,Neacau,1,/users/adrian-neacau.3d2192c4/badges,
+Darren,,Glasper,2,/users/darren-glasper/badges,Avanade
 Stefan,,Schmid,0,/users/sschmid/badges,
 Pascal,,Stalder,1,/users/pascal-stalder/badges,
 Antoine,,Combremont,2,/users/antoine-combremont/badges,
@@ -27,7 +31,6 @@ Tobias,,Denzler,2,/users/tobias-denzler/badges,
 Oleksii,,Shcherbak,1,/users/oleksii-shcherbak/badges,
 Adrian,,Neacau,2,/users/adrian-neacau/badges,
 Philippe,,Bürgisser,1,/users/philippe-burgisser.0ad83487/badges,
-Darren,,Glasper,1,/users/darren-glasper/badges,Avanade
 Aymen,,Furter,2,/users/aymen-furter/badges,
 Sven,,Lüders,2,/users/sven-lueders/badges,
 Michael,,Montana,2,/users/michael-montana/badges,A. Baggenstos & Co. AG

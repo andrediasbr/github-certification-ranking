@@ -1,30 +1,63 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
-Ayobami,,Adebayo,2,/users/bammy/badges,Eficode
+Benjamin,,Poh,1,/users/benjamin-poh/badges,
+Gaurav,,Jauhari,1,/users/gaurav-jauhari.732bf736/badges,
+Jeffrey,,Cai,1,/users/jeffrey-cai.1c7cb307/badges,
+Sevag,,Tamoukian,1,/users/sevag-tamoukian/badges,Ingram Micro Cloud
+Kiran,,Busi,1,/users/kiran-busi/badges,
+Kushagra,,Pareek,1,/users/kpareek/badges,
+Dimitri,,Baikrich,1,/users/dimitri-baikrich/badges,
+Ben,,Leane,1,/users/ben-leane.352932ab/badges,
+Ali,,Sadreddini,1,/users/ali-sadreddini/badges,Insight Enterprises
+Channa,,Goonawardhana,1,/users/channa-goonawardhana/badges,
+Duane,,Purcell,1,/users/duane-purcell.44778bb5/badges,
+Diego,,Cruz,3,/users/diego-cruz-ti/badges,Ingram Micro Cloud
+Manas,,Bisoi,1,/users/manas-bisoi.92ea93ac/badges,
+Joel,,Percy,1,/users/joel-percy/badges,
+Nezar,,Ali,1,/users/nezar-ali/badges,
+Kevin,,Tang,1,/users/kevin-tang.2fab84c7/badges,
+Kyle,,Tate,1,/users/kyle-tate.40c1ac9a/badges,
+Tharindu,,Gangodagama,3,/users/tharindu-gangodagama/badges,
+Patrick,,Tsang,1,/users/patrick-tsang.0bfc29cd/badges,
+Hatem,,Elbakoury,3,/users/hatem-elbakoury.6a5fff8b/badges,
+Ross Elizabeth,,Asto,2,/users/ross-elizabeth-asto/badges,
+Ben,,Leane,5,/users/ben-leane/badges,
+Michael,,Biallas,2,/users/michael-biallas.40882be0/badges,
+Leonardo,,Diaz Deramond,2,/users/ldiazderamond/badges,
+Dan,,Wheaton,2,/users/dan-wheaton/badges,
+Daniel,,Weatherhead,2,/users/daniel-weatherhead.1546c1d0/badges,
+Tyson,,Lawrie,2,/users/tysonlawrie/badges,EY
+Ayobami,,Adebayo,3,/users/bammy/badges,Eficode
+Tama,,Waddell,1,/users/tama-waddell/badges,
+Scott,,Aquilina,1,/users/scott-aquilina.37b6d438/badges,
+Rebecca,,Guy,1,/users/rebecca-guy.764dda45/badges,
+Vikas,,Vaidya,3,/users/codespry/badges,CV
+Ollie,,Flavel,2,/users/ollie-flavel.1208c9f2/badges,
+Jamie,,Grimwood,4,/users/jamie-grimwood/badges,
+AJ,,Bajada,3,/users/aj-bajada/badges,
+Aaron,,Co Hee,4,/users/aaron-co-hee/badges,
+Ahmad,,H.,1,/users/ahmad-husaini.b7235758/badges,Arinco
+Bruno,,Faria,2,/users/bnlf/badges,Insight Enterprises
 Brooke,,Martin,1,/users/brooke-todd-maddix/badges,Arinco
 Tanguy,,Fornier Le Ray,1,/users/tanguy-fornier-le-ray/badges,
 Lyndon,,Lyndon,1,/users/lyndon-lyndon/badges,
 Jing,,LEI,1,/users/jing-lei.8a6f4693/badges,
 Ivan,,Maclaine,1,/users/ivan-maclaine/badges,
 Tom,,Kavanagh,3,/users/tkav/badges,
-Ben,,Leane,4,/users/ben-leane/badges,
 Shawn,,St Mart,3,/users/shawn-st-mart/badges,
 Martin,,Leung,1,/users/martin-leung.f8966d54/badges,
 Jorge,,Arias,2,/users/jorge-arias.9a16e7f2/badges,
 Chris,,Cooke,1,/users/chris-cooke.ed28873d/badges,
 Hung,,Dinh,1,/users/hungo/badges,Furō
-Diego,,Cruz,2,/users/diego-cruz-ti/badges,Ingram Micro Cloud
 Nathan,,Chau,3,/users/nathanchau/badges,
-Jamie,,Grimwood,3,/users/jamie-grimwood/badges,
 Marco,,Celon,14,/users/marco-celon.53bc8019/badges,GitHub
 Catherine,,King,1,/users/catherine-king.04454e18/badges,
 Sneha,,Chow,1,/users/sneha-chow/badges,
 Amit,,Alon,0,/users/amit-alon/badges,
-Heidi,,Pilypas,0,/users/heidi-pilypas/badges,
+Heidi,,Pilypas,1,/users/heidi-pilypas/badges,
 Simon,,Giesemann,2,/users/simon-giesemann/badges,GitHub
 Ian,,Davey,1,/users/ian-davey.c5588e47/badges,
 Angie,,Fasciani,1,/users/angie-fasciani.fd75bdf6/badges,
 Anthony,,Borton,1,/users/anthony-borton/badges,Microsoft
-Hatem,,Elbakoury,2,/users/hatem-elbakoury.6a5fff8b/badges,
 Shawn,,St Mart,1,/users/shawn-st-mart.3e5becd9/badges,
 Chris,,Plewa,1,/users/chris-plewa/badges,
 Alex,,Vaziri,0,/users/alex-vaziri/badges,
@@ -73,7 +106,6 @@ Chitra,,Raju,1,/users/chitra-raju.8b6e7e6a/badges,Infosys
 Wenshuo,,Wang,1,/users/wenshuo-wang.4a721323/badges,The Univeristy of Weatern Australia
 Akash,,Singh,1,/users/akash-singh.35487603/badges,
 Zexi,,Kong,1,/users/zexi-kong/badges,
-Aaron,,Co Hee,3,/users/aaron-co-hee/badges,
 Kanwarpreet,,Sethi,2,/users/kanwarpreet-sethi.93a19f80/badges,
 Fadi,,Sh,1,/users/fadi-sh.7cf91fa4/badges,
 Joseph,,York,1,/users/joseph-york.05108569/badges,LAB3
@@ -112,7 +144,6 @@ Deanna,,Spinks,1,/users/deanna-spinks/badges,
 Matt,,Wicks,1,/users/matt-wicks/badges,SSW
 Jia Jhin,,Loh,2,/users/jia-jhin-loh/badges,
 Nandhakumar,,Krishnan,2,/users/nandhakumar-krishnan.e20bed53/badges,
-Tharindu,,Gangodagama,2,/users/tharindu-gangodagama/badges,
 Dylan,,McCarthy,2,/users/dylan-mccarthy.b11ab6bd/badges,Versent
 Aashish,,Jolly,1,/users/aashish-jolly/badges,Versent
 Stephen,,Jones,2,/users/stephen-jones.c8a783a7/badges,
@@ -131,7 +162,6 @@ Bharathi,,Murugesan,1,/users/bharathi-murugesan.868d2d7d/badges,Wipro Ltd
 Juan Rafael,,Tangonan,1,/users/juan-rafael-tangonan.065b50f8/badges,
 PENG,,HAO,1,/users/peng-hao.6f39f48d/badges,
 Sakil,,Khan,1,/users/sakil-khan.c5725a56/badges,
-AJ,,Bajada,2,/users/aj-bajada/badges,
 Yikai,,Shi,2,/users/yikai-shi.c2cf8e45/badges,
 Daniele,,Vicario,1,/users/daniele-vicario/badges,
 Cihan,,Solbudak,2,/users/cihan-solbudak/badges,
@@ -165,7 +195,6 @@ Devan,,Fedhi,1,/users/devan-fedhi/badges,
 Suzy,,Sun,1,/users/suzy-sun.864a7980/badges,
 Achref,,Marzouki,1,/users/achref-marzouki.ec0e79d7/badges,
 James,,Bannan,2,/users/james-bannan/badges,
-Michael,,Biallas,1,/users/michael-biallas.40882be0/badges,
 mohd amaan,,hashmi,1,/users/mohd-amaan-hashmi.100863ab/badges,
 Alex,,Liu,1,/users/alex-liu.9976b0c4/badges,
 Thomas,,Williams,1,/users/thomas-williams.0a2b1eae/badges,
@@ -192,7 +221,6 @@ Jiale,,Zhang,1,/users/jiale-zhang.939fa952/badges,
 Geethu,,Sathyan,1,/users/geethu-sathyan/badges,
 Richard,,Timbers,1,/users/richard-timbers/badges,Cognizant
 Dimitri,,Remoiville,1,/users/dimitri-remoiville/badges,
-Dan,,Wheaton,1,/users/dan-wheaton/badges,
 Rishant,,Sharma,1,/users/rishant-sharma.bcd02d10/badges,
 Deepthi,,Rao,1,/users/deepthi-rao.06ea2eca/badges,
 Danny,,Chen,1,/users/danny-chen.1b1bf21c/badges,
@@ -219,7 +247,6 @@ Adam,,Simmonds,1,/users/adam-simmonds.4f5e4169/badges,
 Jaisree,,Subramanian,1,/users/jaisree-subramanian.e1d226d0/badges,
 Shahil,,Prasad,1,/users/shahil-prasad.64368532/badges,
 Paul,,Caon,0,/users/paul-caon/badges,
-Patrick,,Tsang,0,/users/patrick-tsang.0bfc29cd/badges,
 Mojtaba,,Shafaghi,1,/users/mojtaba-shafaghi/badges,
 Yun,,Shi,1,/users/yun-shi.87b879b9/badges,
 Omri,,Bornstein,1,/users/omri-bornstein/badges,
@@ -256,17 +283,14 @@ Wenlong,,Feng,1,/users/wenlong-feng/badges,
 Faisal,,Ramay,1,/users/faisal-ramay.10d238b2/badges,
 Sanjay,,Kanakkot Viswanathan,2,/users/sanjay-kanakkot-viswanathan/badges,
 Daniel,,Fang,1,/users/daniel-fang.bdab5d63/badges,
-Leonardo,,Diaz Deramond,1,/users/ldiazderamond/badges,
 SundarRajan,,Sundarakatti,1,/users/sundarrajan-sundarakatti/badges,
 Nachammai,,Muthiah,1,/users/nachammai-muthiah/badges,
 Kumaran,,Narayanasamy,1,/users/kumaran-narayanasamy.0ad970ec/badges,
 Khan,,Yap,1,/users/khan-yap/badges,
-Tyson,,Lawrie,1,/users/tysonlawrie/badges,EY
 Maxim,,Mazurok,5,/users/maxim-mazurok/badges,WiseTech Global
 Ross,,McDermott,1,/users/ross-mcdermott.a1a343cd/badges,
 Rakesh,,Lakshminarayana,1,/users/rakesh-lakshminarayana/badges,
 Jonathon,,Reid,1,/users/jonathon-reid.f69aad79/badges,
-Ross Elizabeth,,Asto,1,/users/ross-elizabeth-asto/badges,
 AJAY PAL,,SINGH,1,/users/ajay-pal-singh.6a1169ca/badges,
 Savithri,,Mannazhimana Babu,1,/users/savithri-mannazhimana-babu/badges,
 Nick,,Marie,1,/users/nick-marie/badges,
@@ -283,7 +307,6 @@ Gayan,,Belpamulle,1,/users/gayan-belpamulle.973129f7/badges,
 Alvin,,Vinalon,1,/users/alvin-vinalon/badges,
 Tess,,Gard,1,/users/tess-gard/badges,
 Thu Phuong,,Hoang,2,/users/thu-phuong-hoang/badges,Avanade
-Ollie,,Flavel,1,/users/ollie-flavel.1208c9f2/badges,
 Matthew,,Tan,1,/users/mathew-tan.304a17c8/badges,
 Joseph,,Okorie,1,/users/joseph-okorie.55eb069a/badges,Versent
 Chi,,Hon,1,/users/chi-hon/badges,
@@ -471,11 +494,9 @@ Jacky,,Huang,1,/users/jacky-huang/badges,
 Martin,,Montgomery,1,/users/martin-montgomery.749ce2cc/badges,
 Vicki,,Turner,0,/users/vicki-turner.06a5b06f/badges,
 Radhika,,Rathnagiri Narasingappa,1,/users/radhika-rathnagiri-narasingappa/badges,
-Vikas,,Vaidya,2,/users/codespry/badges,CV
 Hooman,,Broujerdi,1,/users/hooman-broujerdi/badges,
 Rohit,,Shangle,1,/users/rohit-shangle.668a27cf/badges,
 Roger,,Symonds,3,/users/roger-symonds.146c684b/badges,
-Bruno,,Faria,1,/users/bnlf/badges,Insight Enterprises
 Muhammad,,Irfan,1,/users/muhammad-irfan.421629dd/badges,
 Gary,,Goh,0,/users/gary-goh.8068ea36/badges,
 Leo,,Arkhipov,0,/users/leoa451/badges,365mesh
@@ -484,10 +505,7 @@ Justin Alex,,Paramanandan,0,/users/justin-alex-paramanandan/badges,GitHub
 Steven,,Honson,0,/users/steven-honson/badges,
 Pranav,,Holavanahalli,0,/users/pranav-holavanahalli/badges,
 Glen,,Babiano,0,/users/glen-babiano/badges,
-Tama,,Waddell,0,/users/tama-waddell/badges,
-Ahmad,,H.,0,/users/ahmad-husaini.b7235758/badges,Arinco
 Zarki,,Salleh,0,/users/zarki-salleh/badges,
-Rebecca,,Guy,0,/users/rebecca-guy.764dda45/badges,
 Anthony,,Scata,0,/users/anthony-scata/badges,DigIO
 Chris,,McKelt,1,/users/chris-mckelt/badges,
 Ricardo,,Campo,0,/users/ricardo-campo/badges,
@@ -529,5 +547,4 @@ Stephanie,,Swenson,0,/users/stephanie-swenson.a2ac34d4/badges,
 Paul,,Smithdale,0,/users/paul-smithdale/badges,
 Cyril,,Gagnaire,0,/users/cyril-gagnaire/badges,Arkahna
 Nicolas,,Broca,0,/users/nicolas-broca/badges,
-Scott,,Aquilina,0,/users/scott-aquilina.37b6d438/badges,
 Paul,,Glavich,0,/users/paul-glavich/badges,Microsoft

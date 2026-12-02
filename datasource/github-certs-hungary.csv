@@ -1,6 +1,8 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
-Ruslan,,Gasseev,3,/users/ruslan-gasseev/badges,
-Gábor,,Demjén,1,/users/gabor-demjen/badges,Epam Systems Kft.
+Tamás Gyula,,Seres,1,/users/tamas-gyula-seres/badges,
+Ruslan,,Gasseev,4,/users/ruslan-gasseev/badges,
+Gábor,,Demjén,2,/users/gabor-demjen/badges,Epam Systems Kft.
+Anand,,Madan,2,/users/anand-madan/badges,
 Hunor,,Böröndy,1,/users/hunor-borondy/badges,
 Mózes,,Szabó,1,/users/mozes-szabo/badges,
 Gnanamuthu,,Pragasamuthu,1,/users/gnanamuthu-pragasamuthu/badges,
@@ -35,7 +37,6 @@ Otto,,Gudszent,1,/users/otto-gudszent/badges,
 Laszlo,,Stomp,1,/users/laszlo-stomp.6decac87/badges,
 Gergely,,Kántor,1,/users/gergely-kantor/badges,
 Marcell,,Suranyi,1,/users/marcell-suranyi/badges,Instructure
-Anand,,Madan,1,/users/anand-madan/badges,
 Peter,,Rakolcza,1,/users/peter-rakolcza/badges,
 István,,Kovács,1,/users/istvan-kovacs.a7b45413/badges,
 Tamás,,Veiland,0,/users/tamas-veiland/badges,Microsoft

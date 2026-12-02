@@ -1,13 +1,34 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Pascal,,Lebouc,1,/users/pascal-lebouc/badges,
+Edouard,,Lelong,1,/users/edouard-lelong/badges,Cellenza
+Eric,,MORELE,1,/users/eric-morele/badges,
+Chadia,,Hassouni,1,/users/chadia-hassouni/badges,
+Mohamed,,ABDENNEBI,1,/users/mohamed-abdennebi.b2ffe283/badges,
+Florian Henri Marie,,Latapie,1,/users/florian-henri-marie-latapie/badges,
+Thibault,,Gibard,1,/users/thibault-gibard/badges,Devoteam
+Wafaa,,TOUNZI,6,/users/wafaa-tounzi/badges,
+Adama,,adama.siby@gmail.com,1,/users/adama-adama-siby-gmail-com/badges,
+Jean-Baptiste,,Fichen,1,/users/jean-baptiste-fichen.dceecebc/badges,
+eric,,gourmelen,1,/users/eric-gourmelen/badges,Arrow ECS
+Alexandre,,Nédélec,4,/users/alexandre-nedelec.6df584c5/badges,
+Isabelle,,LE GARLES,1,/users/isabelle-le-garles/badges,
+Rémi,,Sorlin,1,/users/remi-sorlin.11c4036a/badges,
+Cédric,,Noureau,2,/users/cedric-noureau.8854af4b/badges,
+Serge,,Baccou,2,/users/serge-baccou/badges,Capgemini
+Pierre-Olivier,,Patin,2,/users/pierre-olivier-patin/badges,
+Jeoffrey,,NGO,7,/users/jeoffrey-ngo/badges,
+Vincent,,Marchal,25,/users/vincent-marchal.87a05753/badges,Avanade
+Philippe,,Sollaud,5,/users/philippe-sollaud/badges,
+Olivier,,Delmotte,26,/users/o.delmotte/badges,Avanade
+Lucas,,Ladreyt,4,/users/lucas-ladreyt.5f38abc4/badges,
+Ibrahima,,MBODJI,2,/users/ibrahima-mbodji/badges,Avanade
+Aurelien,,TOURNIER,2,/users/aurelien-tournier.abef8152/badges,
+Marvin,,Pedron,2,/users/marvin-pedron/badges,
 Julie,,Quach,1,/users/julie-quach.87dd0a4a/badges,
 Kévin,,Péricart,1,/users/kevin-pericart/badges,
 Romain,,LE DISEZ,1,/users/romain-le-disez/badges,
-Vincent,,Marchal,24,/users/vincent-marchal.87a05753/badges,Avanade
-Olivier,,Delmotte,25,/users/o.delmotte/badges,Avanade
 Dali,,MERSEL,1,/users/dali-mersel/badges,
 Loïc,,Albarracin,9,/users/loic-albarracin/badges,
-Jeoffrey,,NGO,6,/users/jeoffrey-ngo/badges,
-Marvin,,Pedron,1,/users/marvin-pedron/badges,
 Alexis,,Perez,0,/users/alexis-perez.b84f801f/badges,
 Virgile,,Malfatti,1,/users/virgile-malfatti/badges,
 Stéphane,,Point,1,/users/stephane-point/badges,
@@ -33,7 +54,6 @@ Fabien,,TRISSIE,1,/users/fabien-trissie/badges,
 Kaikai,,XING,1,/users/kaikai-xing/badges,
 Kiswendsida Ulrich A.,,OUEDRAOGO,1,/users/kiswendsida-ulrich-a-ouedraogo/badges,
 Hiba,,Elouariti,1,/users/hiba-elouariti.b7fae8fd/badges,
-Wafaa,,TOUNZI,3,/users/wafaa-tounzi/badges,
 Demousselle,,Sébastien,1,/users/demousselle-sebastien/badges,
 Roman,,Lushkin,1,/users/roman-lushkin.7d4e38f5/badges,
 Hubert,,de Fleurian,2,/users/hubert-de-fleurian/badges,Avanade
@@ -77,11 +97,10 @@ Zeyna-Misra,,Avoma-Yi-Rossatanga Rignault,1,/users/zeyna-misra-avoma-yi-rossatan
 Elouan,,Teissere,1,/users/elouan-teissere/badges,
 Aboubakar,,Saly,1,/users/aboubakar-saly/badges,EPITA
 Jules,,Vialas,1,/users/jules-vialas/badges,
-Van-Thanh-Tu,,NGUYEN,1,/users/van-thanh-tu-nguyen/badges,Avanade
+Van-Thanh-Tu,,NGUYEN,2,/users/van-thanh-tu-nguyen/badges,Avanade
 Baptiste,,Saltel,1,/users/baptiste-saltel/badges,
 Thibault,,Gauthier,1,/users/thibault-gauthier/badges,
 Salma,,Ettafs,1,/users/salma-ettafs/badges,
-Philippe,,Sollaud,4,/users/philippe-sollaud/badges,
 Yassine,,Cheniour,1,/users/yassine-cheniour/badges,
 maxime,,ruffenach,1,/users/maxime-ruffenach/badges,
 Hemza,,NEDJARI BENHADJ ALI,1,/users/hemza-nedjari-benhadj-ali.c3805ab0/badges,
@@ -138,7 +157,6 @@ Marc,,Chen,1,/users/marc-chen.87c509a7/badges,Veolia France
 David,,BENOIT,1,/users/david-benoit.6cbaab1a/badges,
 Imad,,ALIAOUI,1,/users/imad-aliaoui/badges,
 Yassine,,ben abbes,1,/users/yassine-ben-abbes/badges,
-Alexandre,,Nédélec,3,/users/alexandre-nedelec.6df584c5/badges,
 Vera,,Filipovich,1,/users/vera-filipovich/badges,
 Franck,,Farré,1,/users/franck-farre.1ef74e6a/badges,
 Pierre-Etienne,,QUIERS,1,/users/pierre-etienne-quiers/badges,
@@ -148,7 +166,6 @@ Sofien,,Henchir,1,/users/sofien-henchir.0abcb0cb/badges,
 Sofian,,Lakhdar,1,/users/sofian-lakhdar/badges,
 Sofian,,Chebboub,1,/users/sofian-chebboub/badges,
 adrien,,dos santos,1,/users/adrien-dos-santos.d910f5de/badges,
-Aurelien,,TOURNIER,1,/users/aurelien-tournier.abef8152/badges,
 Anaël,,BOUCHEMA,1,/users/anael-bouchema/badges,Sogeti - Capgemini
 Alexandre,,Arrive-Cornec,3,/users/alexandre-arrive-cornec/badges,Veeam Software
 Cemre,,Rasgelener,1,/users/cemre-rasgelener/badges,
@@ -173,7 +190,6 @@ Walid,,Majdoubi,1,/users/walid-majdoubi/badges,
 Ludovic,,Thuard,1,/users/ludovic-thuard/badges,
 Thibaud,,Dirou,1,/users/thibaud-dirou/badges,
 Victor,,VAIZAND,1,/users/victor-vaizand/badges,
-Lucas,,Ladreyt,3,/users/lucas-ladreyt.5f38abc4/badges,
 Jules,,RUBIN,1,/users/jules-rubin/badges,
 Axel,,Villeret,1,/users/axel-villeret/badges,
 Mourad,,SALHI,1,/users/mourad-salhi/badges,
@@ -196,10 +212,8 @@ Guillaume,,IMPELLIZZERI,1,/users/guillaume-impellizzeri/badges,Sogeti
 Mario,,Skaff,1,/users/mario-skaff/badges,
 Jérémie,,AUBAUD,1,/users/jeremie-aubaud/badges,
 Régis,,SOCHARD,1,/users/regis-sochard/badges,
-Serge,,Baccou,1,/users/serge-baccou/badges,Capgemini
 alpha,,Diallo,2,/users/alpha-diallo.fdbbd4e9/badges,
 José,,Hernández Rizo,1,/users/jose-hernandez-rizo.0e1df5fb/badges,
-Pierre-Olivier,,Patin,1,/users/pierre-olivier-patin/badges,
 Guilhem,,Martin,1,/users/guilhem-martin/badges,
 Sydney-Baptiste,,Goeury,1,/users/sydney-baptiste-goeury/badges,
 Florent,,NADAUD,1,/users/florent-nadaud/badges,Capgemini
@@ -232,7 +246,6 @@ ARTEM,,TARANOV,1,/users/artem-taranov/badges,
 Sigfrid,,Couto,1,/users/sigfrid-couto/badges,
 Lotfi,,Akrimi,1,/users/lotfi-akrimi.adb77a1f/badges,
 Houssem Eddine,,Azzouz,1,/users/houssem-eddine-azzouz.acf62c19/badges,
-Cédric,,Noureau,1,/users/cedric-noureau.8854af4b/badges,
 Taoufik,,AIT ALLA,1,/users/taoufik-ait-alla/badges,Microsoft
 Chouaib,,Hentabli,1,/users/chouaib-hentabli/badges,
 Bruce,,LANE,1,/users/bruce-lane.d4d3da09/badges,
@@ -265,7 +278,6 @@ Samuel,,CASIN,1,/users/samuel-casin/badges,
 Michael,,Durand,1,/users/michael-durand.d3610335/badges,Avanade
 Thierry Triet,,LAM,1,/users/thierrytrietlam/badges,
 Romain,,Petit,1,/users/romain-petit.5ed5f430/badges,H2V Solutions
-Ibrahima,,MBODJI,1,/users/ibrahima-mbodji/badges,Avanade
 Thomas,,SLOBODA,1,/users/thomas-sloboda/badges,
 RODRIGUE,,YENGO,1,/users/rodrigue-yengo/badges,ARCHIA365
 Oliver,,Fletcher,1,/users/oliverfletcher/badges,Rivada Space Networks
@@ -279,7 +291,6 @@ Jean-François,,GUEYFFIER,1,/users/jean-francois-gueyffier/badges,
 Jérôme,,Djebari,1,/users/jerome-djebari.0a9396a4/badges,
 Philippe,,Armando,1,/users/philippe-armando.7c5fa0f9/badges,
 Gilles,,Martin,1,/users/gilles-martin-badges/badges,
-Rémi,,Sorlin,0,/users/remi-sorlin.11c4036a/badges,
 Jean-Benoit,,Paux,2,/users/jean-benoit-paux/badges,Pimp My Cloud
 Kévin,,Lancien,1,/users/kevin-lancien.d5922304/badges,Talan Solution
 Amelie,,Clouvel,0,/users/amelie-clouvel.fd22dd8b/badges,Microsoft France
