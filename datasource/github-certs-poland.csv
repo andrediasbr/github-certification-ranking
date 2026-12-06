@@ -1,7 +1,12 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Konrad,,Dudek,1,/users/konrad-dudek.2c82db44/badges,
+Marcin,,Karkocha,1,/users/marcin-karkocha/badges,SoftwareOne
+Piotr,,Skrobski,1,/users/piotr-skrobski/badges,
+Adam,,Dziomdziora,1,/users/adam-dziomdziora.fde4c383/badges,
+Aliaksandr,,Kukrash,1,/users/aliaksandr-kukrash/badges,
+Marcin,,Kuzniacki,1,/users/marcin-kuzniacki/badges,Predica
 Robert,,Siurek,13,/users/robert-siurek/badges,Eficode
 Oleksandr,,Vasyliev,1,/users/oleksandr-vasyliev.26cb0155/badges,
-Adam,,Dziomdziora,1,/users/adam-dziomdziora.fde4c383/badges,
 Mikhail,,Panamar,1,/users/mikhail-panamar/badges,
 Aliaksei,,Zmitrukevich,1,/users/aliaksei-zmitrukevich.5d8b2018/badges,
 Paweł,,Konieczny,1,/users/pawel-konieczny.c0157459/badges,
@@ -290,7 +295,6 @@ Adam,,Ras,1,/users/adam-ras.2dd46a33/badges,
 Kamil,,Kranz,1,/users/kamil-kranz.f78b75fc/badges,
 Gabriela,,Gurgul,0,/users/gabriela-gurgul/badges,
 Tomasz,,Pęczek,0,/users/tomasz-peczek/badges,
-Konrad,,Dudek,0,/users/konrad-dudek.2c82db44/badges,
 Aleksei,,Pushnov,0,/users/aleksei-pushnov/badges,
 Piotr,,Mierzejewski,0,/users/piotr-mierzejewski.1d6fb15c/badges,
 Mateusz,,Borkowski,0,/users/mateusz-borkowski/badges,

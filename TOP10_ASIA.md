@@ -1,6 +1,6 @@
 # � TOP 10 GitHub Certifications - Asia
 
-> Last updated: December 02, 2026 at 20:20 UTC
+> Last updated: December 06, 2026 at 05:56 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -24,10 +24,10 @@
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Canarys Automations Limited | 582 | 39 |
-| 🥈 #2 | Tata Consultancy Services | 399 | 251 |
-| 🥉 #3 | Accenture | 210 | 192 |
+| 🥈 #2 | Tata Consultancy Services | 400 | 252 |
+| 🥉 #3 | Accenture | 211 | 193 |
 | #4 | Cognizant | 123 | 97 |
-| #5 | Wipro | 117 | 85 |
+| #5 | Wipro | 118 | 86 |
 
 ---
 
@@ -35,8 +35,8 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | India | 20293 | 16666 |
-| 🥈 #2 | Japan | 570 | 391 |
+| 🥇 #1 | India | 20346 | 16706 |
+| 🥈 #2 | Japan | 582 | 402 |
 | 🥉 #3 | Singapore | 305 | 254 |
 | #4 | Sri Lanka | 303 | 284 |
 | #5 | China | 239 | 221 |
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 18,874
-- **Total Badges Earned**: 23,026
+- **Total Certified Users**: 18,929
+- **Total Badges Earned**: 23,097
 - **Average Badges per User**: 1.22
 - **Highest Badge Count**: 24
 
