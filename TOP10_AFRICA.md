@@ -1,6 +1,6 @@
 # 🦁 TOP 10 GitHub Certifications - Africa
 
-> Last updated: December 06, 2026 at 05:56 UTC
+> Last updated: December 09, 2026 at 09:46 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 

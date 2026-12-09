@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Kristinn,,Tyr Gunnarsson,1,/users/kristinn-tyr-gunnarsson/badges,
 Jan,,Krag,1,/users/jan-krag.230ea3c4/badges,
 Kenneth,,Damsø,1,/users/kenneth-damso/badges,
 Kasper,,Møller,2,/users/kasper-moller.622b16a6/badges,
@@ -14,7 +15,6 @@ Danny,,Lajer,1,/users/danny-lajer/badges,
 Amruta,,Shetye,3,/users/amruta-shetye.ea23c764/badges,
 Donny,,Winther,7,/users/donny-winther/badges,Atea Denmark
 Anna,,Marzona,0,/users/anna-marzona.0fcee985/badges,
-Abhijit,,Darvankar,3,/users/abhijit-darvankar/badges,
 Steffen,,Petersen,1,/users/steffen-petersen.3fa0eb9e/badges,Eficode
 Yelin,,Wang,1,/users/yelin-wang.280f763a/badges,
 Rasmus Ulslev,,Pedersen,1,/users/rasmus-ulslev-pedersen/badges,

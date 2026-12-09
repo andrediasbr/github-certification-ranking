@@ -1,4 +1,6 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Dmytro,,Tielnyi,1,/users/dmytro-tielnyi.8e95ae4d/badges,
+Elisavet,,Kyritsi,14,/users/elisavet-kyritsi/badges,
 Edwin,,Rienstra,1,/users/edwin-rienstra/badges,
 Alexander,,Panfilenok,1,/users/alexander-panfilenok.7b24cd80/badges,
 suraj,,tikoo,1,/users/suraj-tikoo.bc4e964d/badges,
@@ -21,7 +23,6 @@ Peter,,Rombouts,2,/users/peter-rombouts/badges,
 Martijn,,Mulder,2,/users/martijn-mulder-sogeti/badges,
 John,de,Keijzer,2,/users/jdekeijzer/badges,SSC-ICT
 Guillermo,,Martinez,1,/users/guillermo-martinez.98c216a2/badges,
-Elisavet,,Kyritsi,10,/users/elisavet-kyritsi/badges,
 Florian,,Rinnofner,3,/users/florian-rinnofner/badges,
 Sudharson,,Aravamudhan,5,/users/sudharson-aravamudhan.c2e1c70f/badges,
 Pavel,,Shchetska,2,/users/pavel-shchetska/badges,
@@ -34,14 +35,14 @@ Justin,,Bonefaas,9,/users/justin-bonefaas.66bf6b76/badges,
 Johan,,van der Hoeven,7,/users/johan-van-der-hoeven/badges,Delta-N
 Clemens,,Clemens.Reijnen@Sogeti.com,2,/users/clemens-clemens-reijnen-sogeti-com/badges,
 Joas,,de Groot,25,/users/joas707/badges,Xebia
-Alexandru,,Lazarescu,17,/users/alexandru-lazarescu/badges,Xebia
+Alexandru,,Lazarescu,18,/users/alexandru-lazarescu/badges,Xebia
 Anne,,Meijer,20,/users/anne-meijer/badges,Xebia
 Erik,,Oppedijk,7,/users/erik-oppedijk/badges,Xebia
 Robert,,de Veen,6,/users/robert-de-veen/badges,Xebia
 Matthijs,,van der Veer,3,/users/matthijsvdveer/badges,Xebia
 Victor,,de Baare,20,/users/victor-de-baare/badges,Xebia
 Gerrit Johannes,,de Graaf,3,/users/gerrit-johannes-de-graaf/badges,Microsoft
-Raymond,,Splinter,20,/users/raymond-splinter/badges,Xebia
+Raymond,,Splinter,21,/users/raymond-splinter/badges,Xebia
 Dennis,,Thie,18,/users/dennisthie/badges,Xebia
 Fabian,,Biesheuvel,21,/users/fabian-biesheuvel/badges,Delta-N
 Joost,,Voskuil,25,/users/joost-voskuil/badges,Delta-N
@@ -176,7 +177,7 @@ Mikka,,van der Velde,1,/users/mikka/badges,
 Cuno,,Reijman,3,/users/equalizer999/badges,GitHub
 Luiz,,Bizzio,1,/users/luizbizzio/badges,
 Beerd,,Veldman,1,/users/beerd-veldman/badges,Fellowmind
-Osama,,Tahir,2,/users/osamaahmed17/badges,Eindhoven University of Technology
+Osama,,Tahir,2,/users/osamaahmed17/badges,ASML
 Viola,,Braams,1,/users/viola-braams/badges,
 Hans,,den Dunnen,1,/users/hans-hans-idrassil-nl/badges,
 Wesley,,Haakman,1,/users/wesley-haakman/badges,
