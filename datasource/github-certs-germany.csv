@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Christoph,,Zapatka,3,/users/christoph-zapatka.744acdf8/badges,Ingram Micro Cloud
 Andreas,,Andorfer,1,/users/andreas-andorfer/badges,
 Jan,,Wedding,1,/users/jan-wedding/badges,
 Sven,,Bulach,1,/users/sven-bulach/badges,
@@ -31,7 +32,6 @@ Afkar,,Alam Khan,1,/users/afkar-alam-khan.94a3d5bd/badges,
 Matthias,,Schulz,1,/users/matthias-schulz.10d47907/badges,
 David,,Wainwright,1,/users/david-wainwright.75ea3429/badges,PRODYNA SE
 Katrin,,Kalbfleisch,1,/users/katrin-kalbfleisch.d84c6c82/badges,
-Christoph,,Zapatka,2,/users/christoph-zapatka.744acdf8/badges,Ingram Micro Cloud
 Andreas,,Müller,1,/users/andreas-muller.304e56f8/badges,
 Matthias,,Delissen,1,/users/matthias-delissen/badges,
 Jeremy,,Askin,1,/users/jeremy-askin.bb41158b/badges,
@@ -49,11 +49,11 @@ Jonathan,,Heard,3,/users/jonathan-heard.1201cd56/badges,
 Florian,,Assmus,7,/users/florian-assmus/badges,
 Till,,Spindler,26,/users/till-spindler/badges,Eficode
 George,,Kosmidis,1,/users/george-kosmidis/badges,
-Kevin,,Leadbeater,1,/users/kevin-leadbeater/badges,"NTT DATA, Inc."
+Kevin,,Leadbeater,2,/users/kevin-leadbeater/badges,"NTT DATA, Inc."
 Julian,,Sievers,2,/users/julian-sievers/badges,NTT DATA
 Maik,,Müller,15,/users/aatmmr/badges,Eficode
 Leon,,Sinlik,8,/users/leon-sinlik/badges,
-Sandra,,Neff,7,/users/sandra-neff.59a05583/badges,
+Sandra,,Neff,6,/users/sandra-neff.59a05583/badges,
 Kay,,Schneutzer,1,/users/kay-schneutzer.be5c2a8c/badges,SoftwareOne
 Gennady,,Solomennikov,3,/users/gennady-solomennikov/badges,Avanade Deutschland GmbH
 DEEPAK,,PANDIT,4,/users/deepak-pandit.92e6b175/badges,Avanade
