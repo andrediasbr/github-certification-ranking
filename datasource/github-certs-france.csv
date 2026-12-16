@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Alix,,Tible,1,/users/alix-tible/badges,
 Anne-Gaëlle,,DEBROISE,1,/users/anne-gaelle-debroise.7ba5a241/badges,
 Nicolas,,Fleury,1,/users/nicolas-fleury/badges,
 Julien,,Molina,1,/users/julien-molina/badges,
@@ -44,6 +45,7 @@ Alexis,,Perez,0,/users/alexis-perez.b84f801f/badges,
 Virgile,,Malfatti,1,/users/virgile-malfatti/badges,
 Stéphane,,Point,1,/users/stephane-point/badges,
 Nabil,,Chebili,1,/users/nabil-chebili/badges,
+Sylvain,,Ainama,1,/users/sylvain-ainama/badges,Randstad
 valentin,,fernandes,1,/users/valentin-fernandes/badges,
 Adrien,,Blair,1,/users/adrien-blair/badges,
 Matmar,,Lysa,1,/users/matmar-lysa/badges,

@@ -1,4 +1,8 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Felix,,Salim,3,/users/felix-salim/badges,
+Chris,,Cooke,2,/users/chris-cooke.ed28873d/badges,
+Marc,,Tricksey,1,/users/marc-tricksey/badges,
+Paul,,Listo,1,/users/paul-listo/badges,
 Dan,,Wang,1,/users/dan-wang.35b0fb9c/badges,
 Nathan,,Chau,4,/users/nathanchau/badges,
 Harish,,Ramamurthi,1,/users/harish-ramamurthi.ddbc2d5c/badges,
@@ -62,7 +66,6 @@ Tom,,Kavanagh,3,/users/tkav/badges,
 Shawn,,St Mart,3,/users/shawn-st-mart/badges,
 Martin,,Leung,1,/users/martin-leung.f8966d54/badges,
 Jorge,,Arias,2,/users/jorge-arias.9a16e7f2/badges,
-Chris,,Cooke,1,/users/chris-cooke.ed28873d/badges,
 Hung,,Dinh,1,/users/hungo/badges,Furō
 Marco,,Celon,14,/users/marco-celon.53bc8019/badges,GitHub
 Catherine,,King,1,/users/catherine-king.04454e18/badges,
@@ -542,7 +545,6 @@ Ryan,,Northam,0,/users/ryan-northam.fd1e4842/badges,
 Alireza,,Radman,0,/users/aradman/badges,Insight Enterprises
 Hamish,,Broadhurst-Tynan,0,/users/hamish-broadhurst-tynan/badges,
 Nelson,,Pui,0,/users/nelson-pui/badges,
-Felix,,Salim,2,/users/felix-salim/badges,
 Mariekie,,Coetzee,0,/users/mariekie/badges,Metro North Health
 John,,Merchant,0,/users/john-merchant.98b97bf6/badges,Azenix
 Jake,,Ginnivan,0,/users/jake-ginnivan/badges,

@@ -1,4 +1,10 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Magnus,,Gielessen,7,/users/magnus-gielessen/badges,
+Till,,Spindler,27,/users/till-spindler/badges,Eficode
+Igor,,Lakhtenkov,15,/users/igor-lakhtenkov.81d2dd0a/badges,
+Yuriy,,Varshavskyy,8,/users/yuriy-varshavskyy/badges,Xebia
+Maik,,Müller,16,/users/aatmmr/badges,Eficode
+Norman,,Punge,1,/users/norman-punge.21caf080/badges,
 Christoph,,Zapatka,3,/users/christoph-zapatka.744acdf8/badges,Ingram Micro Cloud
 Andreas,,Andorfer,1,/users/andreas-andorfer/badges,
 Jan,,Wedding,1,/users/jan-wedding/badges,
@@ -44,21 +50,17 @@ Stefan,,Fries,1,/users/stefan-fries.b7fa9fa0/badges,
 Simon,,Lechler,1,/users/simon-lechler/badges,
 Patrick,,Cassel,3,/users/patrick-cassel/badges,
 Markus,,Walker,2,/users/markus-walker.adb2dcf6/badges,
-Magnus,,Gielessen,4,/users/magnus-gielessen/badges,
 Jonathan,,Heard,3,/users/jonathan-heard.1201cd56/badges,
 Florian,,Assmus,7,/users/florian-assmus/badges,
-Till,,Spindler,26,/users/till-spindler/badges,Eficode
 George,,Kosmidis,1,/users/george-kosmidis/badges,
 Kevin,,Leadbeater,2,/users/kevin-leadbeater/badges,"NTT DATA, Inc."
 Julian,,Sievers,2,/users/julian-sievers/badges,NTT DATA
-Maik,,Müller,15,/users/aatmmr/badges,Eficode
 Leon,,Sinlik,8,/users/leon-sinlik/badges,
 Sandra,,Neff,6,/users/sandra-neff.59a05583/badges,
 Kay,,Schneutzer,1,/users/kay-schneutzer.be5c2a8c/badges,SoftwareOne
 Gennady,,Solomennikov,3,/users/gennady-solomennikov/badges,Avanade Deutschland GmbH
 DEEPAK,,PANDIT,4,/users/deepak-pandit.92e6b175/badges,Avanade
 André,,Böttcher,2,/users/andre-bottcher/badges,Avanade Deutschland GmbH
-Igor,,Lakhtenkov,14,/users/igor-lakhtenkov.81d2dd0a/badges,
 Jonas,,Wanninger,2,/users/jonas-wanninger/badges,
 Fabian,,Schächter,2,/users/fabian-schachter.f64f8d6a/badges,Accenture
 Florian,,Eckert,6,/users/florian-eckert.f49f0bb4/badges,Slalom GmbH
@@ -124,7 +126,6 @@ Simon,,Keßler,1,/users/simon-kessler.4331d5e5/badges,
 Jacobo,,Azmani,1,/users/jacobo-azmani/badges,CGI
 Simon,,Pham,1,/users/simon-pham.11010294/badges,IT Center
 Oliver,,Pürner,1,/users/oliver-purner/badges,
-Marcus,,Fenner,2,/users/mfen/badges,Slalom Build
 Noah,,Kleinert,1,/users/noah-kleinert.1ab1cc52/badges,
 Leon,,Kling,1,/users/leon-kling/badges,
 Patrick,,Parthen,1,/users/patrick-parthen/badges,
@@ -215,7 +216,6 @@ Zohaib,,Hassan,1,/users/zohaib-hassan.f13845b2/badges,
 Tobias,,Klingenberg,1,/users/tobias-klingenberg/badges,Technical University of Munich
 Marvin,,Kohlmann,1,/users/marvin-kohlmann.ddaa1b90/badges,
 Maximilian,,Schnieder,1,/users/maximilian-schnieder/badges,
-Yuriy,,Varshavskyy,6,/users/yuriy-varshavskyy/badges,Xebia
 Zhinoo,,Zobairi,1,/users/zhinoo-zobairi/badges,
 Maik,,Mursall,2,/users/maik-mursall/badges,
 Razvan,,Tataru,1,/users/razvan-tataru.3565dc2a/badges,

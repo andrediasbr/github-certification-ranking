@@ -1,4 +1,6 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Henry,,Luosujärvi,8,/users/henry-luosujarvi/badges,
+Tapio,,Tuomisto,2,/users/tapio-tuomisto/badges,
 Adriaan,,hi@aknapen.nl,1,/users/adriaan-hi-aknapen-nl/badges,
 Mika,,Aho,1,/users/mika-aho.e704912f/badges,
 Niko,,Kivikko,2,/users/niko-kivikko.a0e0e009/badges,
@@ -18,7 +20,7 @@ Tatu,,Kairi,2,/users/tatu-kairi/badges,
 Strasdosky,,Otewa,2,/users/strasdosky-otewa/badges,
 Sari,,Ahonen,2,/users/sari-ahonen/badges,
 Rachmad,,Fauzan,3,/users/rachmad-fauzan/badges,
-Pekka,,Sahi,7,/users/pekka-sahi.d4158f93/badges,
+Pekka,,Sahi,6,/users/pekka-sahi.d4158f93/badges,
 Miska,,Braun,7,/users/miskabraun/badges,Eficode Oy
 Mika,,Tavi,6,/users/mika-tavi/badges,Eficode
 Maija,,Poppanen,3,/users/maija-poppanen/badges,
@@ -27,7 +29,6 @@ Juha,,Luoto,7,/users/juha-luoto/badges,Eficode
 Joni,,Lahtinen,3,/users/joni-lahtinen/badges,
 Jarmo,,Koivusaari,6,/users/jarmo-koivusaari/badges,Eficode Oy
 Jae,,Lo Presti,3,/users/jae-lo-presti/badges,
-Henry,,Luosujärvi,7,/users/henry-luosujarvi/badges,
 Henri,,Immonen,2,/users/henri-immonen/badges,
 Heikki,,Europaeus,4,/users/heikki-europaeus/badges,
 Heidi,,Koivisto,21,/users/heidi-koivisto.dd513e2c/badges,Eficode

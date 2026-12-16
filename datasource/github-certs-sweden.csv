@@ -1,4 +1,6 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Magnus,,Timner,18,/users/magnus-timner.ddd6329c/badges,Eficode
+Simon,,Liolios,3,/users/simon-liolios/badges,
 Alex,,Lundgren,1,/users/alex-lundgren/badges,
 Suhas,,Patil,1,/users/suhas-patil.f508e736/badges,
 Peter,,Drougge,1,/users/peter-drougge/badges,
@@ -16,7 +18,6 @@ Erik,,Hjalmarsson,6,/users/erik-hjalmarsson/badges,
 Stefan,,Olivebring,2,/users/stefan-olivebring/badges,Eficode
 Patrik,,Polyak,8,/users/patrik-polyak/badges,Eficode
 Mathias,,Olausson,14,/users/mathias-olausson/badges,Eficode
-Magnus,,Timner,17,/users/magnus-timner.ddd6329c/badges,Eficode
 Jorge,,Montero,3,/users/jorge-montero.d6ffec73/badges,
 Jessica,,Chavez Ruiz,6,/users/jessica-chavez-ruiz.1bf5de96/badges,
 Ilana,,Almaleh,4,/users/ilana-almaleh/badges,
@@ -27,7 +28,6 @@ Carl,,Harris,2,/users/carl-harris.a210c59e/badges,Solidify
 Alexander,,Hjelm,4,/users/alexander-hjelm.d61a84b9/badges,
 Simon,,Minshall,7,/users/simon-minshall.20aca067/badges,
 Andreas,,Bergman,1,/users/andreas-bergman.902f91e0/badges,
-Simon,,Liolios,2,/users/simon-liolios/badges,
 Suhas,,Patil,3,/users/suhas-patil.73d23ddf/badges,
 Emil,,Sjölander,5,/users/emil-sjolander/badges,
 Jakob,,Johansson,7,/users/jakob-johansson.9602948e/badges,
