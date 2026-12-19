@@ -1,9 +1,34 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Alexandru,,Lazarescu,21,/users/alexandru-lazarescu/badges,Xebia
+Tijmen,,van de Kamp,1,/users/tijmenvdk/badges,
+Joas,,de Groot,27,/users/joas707/badges,Xebia
+Darrel,,Ronald,1,/users/darrel-ronald/badges,
+Fokko,,Veegens,18,/users/fokko-veegens/badges,Xebia
+Anne,,Meijer,21,/users/anne-meijer/badges,Xebia
+Hans,,Bakker,3,/users/hansmbakker/badges,Xebia
+Jesse,,Swart,2,/users/jesse-swart/badges,Xebia
+Marcel,,de Vries,2,/users/marcel-de-vries.0c79b3ff/badges,
+Rene,,van Osnabrugge,7,/users/rene-van-osnabrugge.8e35eff3/badges,Xebia
+Matthijs,,van der Veer,4,/users/matthijsvdveer/badges,Xebia
+Bas,,van de Sande,9,/users/bas-van-de-sande/badges,Xebia
+Jesse,,Houwing,27,/users/jessehouwing/badges,Xebia
+Virginia,,Hamra,11,/users/virginia-hamra-2/badges,Xebia
+Liuba,,Gonta,3,/users/liuba-gonta/badges,Xebia
+Jasper,,Gilhuis,4,/users/jasper-gilhuis/badges,
+Sander,,Trijssenaar,2,/users/trijssenaar/badges,Xebia
+Dennis,,Thie,19,/users/dennisthie/badges,Xebia
+Peter,,Szekeli,24,/users/peter-szekeli/badges,Xebia
+Raymond,,Splinter,23,/users/raymond-splinter/badges,Xebia
+Robert,,de Veen,7,/users/robert-de-veen/badges,Xebia
+Hidde,,de Smet,18,/users/hidde-de-smet/badges,Xebia
+Victor,,de Baare,21,/users/victor-de-baare/badges,Xebia
+Erick,,Segaar,5,/users/erick-segaar/badges,Xebia
+Rutger,,Buiteman,3,/users/rutger-buiteman/badges,Xebia
+Hendrik,,Bruinsma,15,/users/hbruinsma/badges,Xebia
+Rob,,Bos,24,/users/rob-bos/badges,Xebia
+Erik,,Oppedijk,8,/users/erik-oppedijk/badges,Xebia
 jeanpaul,,keybets,1,/users/jeanpaul-keybets/badges,
-Jesse,,Houwing,26,/users/jessehouwing/badges,Xebia
-Rob,,Bos,23,/users/rob-bos/badges,Xebia
 Fabian,,Biesheuvel,22,/users/fabian-biesheuvel/badges,Delta-N
-Raymond,,Splinter,22,/users/raymond-splinter/badges,Xebia
 Douwe,,van de Ruit,1,/users/douwe-van-de-ruit.ad23de50/badges,
 Misha,,Krug,1,/users/misha-krug/badges,
 Dmytro,,Tielnyi,1,/users/dmytro-tielnyi.8e95ae4d/badges,
@@ -41,35 +66,18 @@ Patriek,,van Dorp,3,/users/patriek-van-dorp.6f60d575/badges,
 Justin,,Bonefaas,9,/users/justin-bonefaas.66bf6b76/badges,
 Johan,,van der Hoeven,7,/users/johan-van-der-hoeven/badges,Delta-N
 Clemens,,Clemens.Reijnen@Sogeti.com,2,/users/clemens-clemens-reijnen-sogeti-com/badges,
-Joas,,de Groot,25,/users/joas707/badges,Xebia
-Alexandru,,Lazarescu,18,/users/alexandru-lazarescu/badges,Xebia
-Anne,,Meijer,20,/users/anne-meijer/badges,Xebia
-Erik,,Oppedijk,7,/users/erik-oppedijk/badges,Xebia
-Robert,,de Veen,6,/users/robert-de-veen/badges,Xebia
-Matthijs,,van der Veer,3,/users/matthijsvdveer/badges,Xebia
-Victor,,de Baare,20,/users/victor-de-baare/badges,Xebia
 Gerrit Johannes,,de Graaf,3,/users/gerrit-johannes-de-graaf/badges,Microsoft
-Dennis,,Thie,18,/users/dennisthie/badges,Xebia
 Joost,,Voskuil,25,/users/joost-voskuil/badges,Delta-N
-Fokko,,Veegens,16,/users/fokko-veegens/badges,Xebia
-Hidde,,de Smet,17,/users/hidde-de-smet/badges,Xebia
 Brent,,Beer,0,/users/brent-beer.4ee43dc3/badges,GitHub
-Hendrik,,Bruinsma,14,/users/hbruinsma/badges,Xebia
 Rimon,,Oz,19,/users/rimon-oz/badges,
-Peter,,Szekeli,23,/users/peter-szekeli/badges,Xebia
 Virginia,,Hamra,2,/users/v-hamra/badges,Xebia
 pascal,,Kruijmel,1,/users/pascal-kruijmel/badges,
 Samuel Henrique,,van Lenthe,11,/users/samuel-henrique-van-lenthe/badges,GitHub
-Rene,,van Osnabrugge,6,/users/rene-van-osnabrugge.8e35eff3/badges,Xebia
 Mark,van der,Burg,13,/users/mark-van-der-burg.22851d3e/badges,Revoltaged
 Roderick,,Schoon,2,/users/roderick-schoon/badges,Delta-N
 Marcel,,Groennou,1,/users/marcel-groennou/badges,Delta-N
-Liuba,,Gonta,2,/users/liuba-gonta/badges,Xebia
-Virginia,,Hamra,10,/users/virginia-hamra-2/badges,Xebia
-Jasper,,Gilhuis,3,/users/jasper-gilhuis/badges,
 Max,,Verhorst,0,/users/max-verhorst/badges,
 Zen,,van Riel,0,/users/zen-van-riel/badges,
-Bas,,van de Sande,8,/users/bas-van-de-sande/badges,Xebia
 Remco,,Eissing,3,/users/remco-eissing/badges,Microsoft
 Jonathan,,Reid,3,/users/jonathan-reid.a8724287/badges,
 Robin,,van Rooij,1,/users/robin-van-rooij/badges,
@@ -172,6 +180,7 @@ Peter,,Diepstraten,1,/users/peter-diepstraten/badges,
 Rico,,Montulet,1,/users/rico-montulet/badges,
 Sander,,Jochems,2,/users/sander-jochems/badges,Capgemini
 Balaji,,Borlepawar,1,/users/balaji-borlepawar/badges,TechMahindra Ltd.
+Kasun,,Rajapakse,5,/users/kasun-rajapakse/badges,
 Stef,,Harmens,3,/users/stef-harmens/badges,
 Joris,,Molenaar,3,/users/joris-molenaar/badges,NAVARA
 Daryl,,Stark,2,/users/daryl.stark/badges,Routz
@@ -282,7 +291,6 @@ Paulien,,Leeuwenburgh,2,/users/paulien-leeuwenburgh/badges,
 Maik,,van der Gaag,3,/users/maik-van-der-gaag/badges,3fifty
 Mike,,Roelofsen,1,/users/mike-roelofsen/badges,ACC ICT
 Hussam,,Hadi,1,/users/hussam-hadi/badges,
-Erick,,Segaar,4,/users/erick-segaar/badges,Xebia
 Rafal,,Pieniazek,1,/users/rafal-pieniazek/badges,
 Rudy,,van Sloten,1,/users/rdvansloten/badges,Hyfen
 Alica,,Tuskova,1,/users/alica-tuskova/badges,Avanade
@@ -313,9 +321,7 @@ Thijs,,limmenthijs@gmail.com,1,/users/thijs-limmenthijs-gmail-com/badges,
 Nitin,,Bhushan,1,/users/nitin-bhushan.6ec7d2df/badges,
 Paul,,van der Ende,1,/users/paul-van-der-ende/badges,
 Dylan,,Prins,1,/users/dylan-prins.406f3945/badges,
-Rutger,,Buiteman,2,/users/rutger-buiteman/badges,Xebia
 Hugo,,ter Doest,1,/users/hugo-ter-doest/badges,
-Jesse,,Swart,1,/users/jesse-swart/badges,Xebia
 Dominik,,Bernert,0,/users/dominik-bernert/badges,
 Jean,,Helie,1,/users/jean-helie/badges,GitHub
 Rodrigo,,Moreirao,1,/users/rodrigo-moreirao/badges,
@@ -326,7 +332,6 @@ Bart,,Wesselink,0,/users/bart-wesselink.708e1e4f/badges,
 Nick,,Nagel,0,/users/nick-nagel.24fceae9/badges,
 Peter,,Kwarts,0,/users/peter-kwarts/badges,Novon Digital
 Roderick,,Bant,1,/users/roderickbant/badges,Avanade
-Sander,,Trijssenaar,0,/users/trijssenaar/badges,Xebia
 Stefan,,Petrushevski,0,/users/stefan-petrushevski.5b791c22/badges,
 Tyrone,,Vriesde,0,/users/tyrone-vriesde/badges,
 Yulia,,Kriulina (van der Meijs),0,/users/yulia.kriulina/badges,

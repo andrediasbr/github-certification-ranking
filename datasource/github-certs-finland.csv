@@ -1,4 +1,6 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Heidi,,Koivisto,22,/users/heidi-koivisto.dd513e2c/badges,Eficode
+Tero,,Takala,8,/users/tero-takala/badges,
 Henry,,Luosujärvi,8,/users/henry-luosujarvi/badges,
 Tapio,,Tuomisto,2,/users/tapio-tuomisto/badges,
 Adriaan,,hi@aknapen.nl,1,/users/adriaan-hi-aknapen-nl/badges,
@@ -15,7 +17,6 @@ Mohammad,,Rahimzadeh,1,/users/mohammad-rahimzadeh.921c17a1/badges,
 Toni,,Korpela,2,/users/toni-korpela/badges,
 Tuomas,,Koskipahta,5,/users/tuomas-koskipahta/badges,
 Tommi,,Santamaa,3,/users/tommi-santamaa/badges,
-Tero,,Takala,7,/users/tero-takala/badges,
 Tatu,,Kairi,2,/users/tatu-kairi/badges,
 Strasdosky,,Otewa,2,/users/strasdosky-otewa/badges,
 Sari,,Ahonen,2,/users/sari-ahonen/badges,
@@ -31,7 +32,6 @@ Jarmo,,Koivusaari,6,/users/jarmo-koivusaari/badges,Eficode Oy
 Jae,,Lo Presti,3,/users/jae-lo-presti/badges,
 Henri,,Immonen,2,/users/henri-immonen/badges,
 Heikki,,Europaeus,4,/users/heikki-europaeus/badges,
-Heidi,,Koivisto,21,/users/heidi-koivisto.dd513e2c/badges,Eficode
 Gleb,,Tishchenko,2,/users/gleb-tishchenko/badges,Eficode
 Evgenii,,Smirnov,2,/users/evgenii-smirnov.eb138467/badges,
 Emil,,Heliste,2,/users/emil-heliste/badges,
@@ -73,7 +73,7 @@ Toni,,Pehkonen,1,/users/toni-pehkonen.71d47d15/badges,
 Magnus,,Mouritzen,1,/users/magnus-mouritzen/badges,
 Juho,,Bruun,1,/users/juho-bruun/badges,
 Sanket,,Joshi,1,/users/sanketjoshi31/badges,
-Juha,,Järvensivu,1,/users/juha-jarvensivu/badges,
+Juha,,Järvensivu,2,/users/juha-jarvensivu/badges,Maestro
 Rinat,,Iamaev,1,/users/rinat-iamaev/badges,
 Niko,,Herold,0,/users/niko-herold/badges,
 Niko,,Ikonen,3,/users/niko-ikonen/badges,

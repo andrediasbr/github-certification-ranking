@@ -1,9 +1,19 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Harald,,Binkle,9,/users/harald-binkle/badges,Xebia
+Daniel,Richard,Snell,13,/users/daniel-snell.f7bc4ec8/badges,Cluster Reply GmbH
+Yuriy,,Varshavskyy,20,/users/yuriy-varshavskyy/badges,Xebia
+Marko,,Sawall,13,/users/marko-sawall/badges,Xebia
+Pascal-Thomas,,Schnetzer,19,/users/pascal-thomas-schnetzer/badges,Eficode
+Maik,,Müller,21,/users/aatmmr/badges,Eficode
+Nico,,Orschel,27,/users/nico-orschel/badges,Xebia
+Martin,,Bauer,1,/users/martin-bauer.12b5de0c/badges,
+Michael,,Kokonowskyj,9,/users/mikokono/badges,D ONE
+Christian,,Twilfer,12,/users/christian-twilfer/badges,Xebia
+Chhitiz,,Buchasia,9,/users/chhitiz-buchasia/badges,Xebia
+Marius,,Boden,18,/users/marius-boden/badges,Xebia
 Magnus,,Gielessen,7,/users/magnus-gielessen/badges,
 Till,,Spindler,27,/users/till-spindler/badges,Eficode
 Igor,,Lakhtenkov,15,/users/igor-lakhtenkov.81d2dd0a/badges,
-Yuriy,,Varshavskyy,8,/users/yuriy-varshavskyy/badges,Xebia
-Maik,,Müller,16,/users/aatmmr/badges,Eficode
 Norman,,Punge,1,/users/norman-punge.21caf080/badges,
 Christoph,,Zapatka,3,/users/christoph-zapatka.744acdf8/badges,Ingram Micro Cloud
 Andreas,,Andorfer,1,/users/andreas-andorfer/badges,
@@ -66,17 +76,9 @@ Fabian,,Schächter,2,/users/fabian-schachter.f64f8d6a/badges,Accenture
 Florian,,Eckert,6,/users/florian-eckert.f49f0bb4/badges,Slalom GmbH
 Padma,,Mesa,3,/users/padma-mesa.aa279427/badges,
 Martin,,Hentschel,3,/users/martin-hentschel.c99bc3da/badges,
-Daniel,Richard,Snell,12,/users/daniel-snell.f7bc4ec8/badges,Cluster Reply GmbH
-Chhitiz,,Buchasia,8,/users/chhitiz-buchasia/badges,Xebia
-Christian,,Twilfer,11,/users/christian-twilfer/badges,Xebia
-Marius,,Boden,16,/users/marius-boden/badges,Xebia
-Marko,,Sawall,8,/users/marko-sawall/badges,Xebia
 Borzenko,,Olena,10,/users/borzenko-olena/badges,Xebia
-Nico,,Orschel,25,/users/nico-orschel/badges,Xebia
-Harald,,Binkle,7,/users/harald-binkle/badges,Xebia
 Anirban,,Ghosh,1,/users/anirban-ghosh.22d2d490/badges,
 Tobias,,Wittenburg,1,/users/tobias-wittenburg.0c857b00/badges,Microsoft
-Michael,,Kokonowskyj,8,/users/mikokono/badges,D ONE
 Michael,,Heinen,1,/users/michael-heinen.2e087ca9/badges,
 Sebastian,,Hinzelmann,1,/users/sebastian-hinzelmann/badges,
 Jakub,,Drzymala,1,/users/jakub-drzymala/badges,
