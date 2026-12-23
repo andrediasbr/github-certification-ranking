@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Felipe,,Romero,7,/users/felipe-romero.e4465206/badges,
 Diego,,Serna,1,/users/diego-serna.4ac18dc9/badges,
 Brenda,,GC,1,/users/brenda-gc.46977dd8/badges,
 Salvador,,Benitez Rodriguez,1,/users/salvador-benitez-rodriguez/badges,
@@ -30,7 +31,6 @@ Francisco Ivan,,Juárez García,1,/users/francisco-ivan-juarez-garcia/badges,tei
 RAFAEL,,PENA VILLARREAL,6,/users/rafael-pena-villarreal/badges,
 Ricardo,,Chepe,1,/users/ricardo-chepe.c744160a/badges,
 Jacobo,,Martínez Rodríguez,2,/users/jacobo-martinez-rodriguez/badges,TEIA
-Felipe,,Romero,1,/users/felipe-romero.e4465206/badges,
 Samuel,,Mendez,1,/users/samuel-mendez.4bd0517b/badges,
 Juan Carlos,,Ganzo Dominguez,2,/users/juan-carlos-ganzo-dominguez/badges,BSide
 Julio Cesar,,Espinosa Mosqueda,2,/users/julio-cesar-espinosa-mosqueda.10a739d9/badges,
@@ -90,7 +90,7 @@ Adalberto,,Moran Lopez,1,/users/adalberto-moran-lopez.99931536/badges,
 Thania Elizabeth,,Arredondo Palacios,1,/users/thania-elizabeth-arredondo-palacios/badges,
 Gustavo,,Reyna,1,/users/gustavo-reyna-mx/badges,
 VALLIAPPAN,,SANKARA NARAYANAN,2,/users/valliappan-sankara-narayanan/badges,
-Gabriel,,Solano De Sixto,1,/users/gabriel-solano-d-sixto/badges,data science
+Gabriel,,Solano De Sixto,1,/users/gabrieldesixto/badges,data science
 Ricardo Ivan,,Macias Fusco,1,/users/ricardo-ivan-macias-fusco/badges,
 Alan,,Villanueva Sanchez,1,/users/alan-villanueva-sanchez/badges,
 Marino,,Chimal,1,/users/marino-chimal/badges,
